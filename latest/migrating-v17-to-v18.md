@@ -35,6 +35,7 @@ React 16 and 17 are no longer supported (for React Native, that means 0.69 or la
 Now `Trans` always decodes the entities after it has parsed the translation, like `IcuTrans` already did, in text and in attribute values, both with `react.unescape` (the default decodes the common entities). Its output is the same for `escapeValue: true` and `false`:
 
 * values render as text, never as markup (this part is in place since v17.1.10): to render markup, use `components` or children, or `{{- var}}` in the translation for a value the translator may insert unescaped
+* a formatter that returns the key and options of a nested translation (`$t({{value, bytes}})`, with `bytes` returning `byte, { "count": 3 }`) is escaped like any other value, so its `"` reaches the options as `&quot;` and they no longer parse (this part is in place since v17.1.10, and plain `t()` does the same with `escapeValue: true`): write that placeholder as `$t({{- value, bytes}})`, as long as the formatter never puts user input into the options
 * entities in the translation itself (`&amp;`, `&lt;`, `&nbsp;`, ...) render as their characters
 * the `shouldUnescape` prop and `react.transDefaultProps.shouldUnescape` are ignored. Remove them. In development and with `debug: true`, `Trans` warns about them (code `DEPRECATED_OPTION`).
 
