@@ -73,10 +73,7 @@ Some basics of i18next and some cool possibilities on how to optimize your local
 
 {% hint style="info" %}
 **Using Next.js?**\
-Since [next-i18next v16](https://www.locize.com/blog/next-i18next-v16/?utm_source=react_i18next_com\&utm_medium=gitbook\&utm_campaign=readme), both App Router and Pages Router are supported in a single package — no boilerplate needed.\
-[Here](https://www.locize.com/blog/next-i18next/?utm_source=react_i18next_com\&utm_medium=gitbook\&utm_campaign=readme) you'll find a blog post on how to best use [next-i18next](https://github.com/i18next/next-i18next) with client side translation download and SEO optimization.
-
-[![](.gitbook/assets/next-i18next.jpg)](https://www.locize.com/blog/next-i18next/?utm_source=react_i18next_com\&utm_medium=gitbook\&utm_campaign=readme)
+Since [next-i18next v16](https://www.locize.com/blog/next-i18next-v16/?utm_source=react_i18next_com\&utm_medium=gitbook\&utm_campaign=readme), both App Router and Pages Router are supported in a single package — no boilerplate needed.
 {% endhint %}
 
 {% hint style="info" %}
@@ -88,9 +85,7 @@ Since [next-i18next v16](https://www.locize.com/blog/next-i18next-v16/?utm_sourc
 
 {% hint style="info" %}
 **Using Gatsby?**\
-[Here](https://github.com/locize/locize-gatsby-example) you can find an example and an appropriate [blog post](https://www.locize.com/blog/gatsby-i18n/?utm_source=react_i18next_com\&utm_medium=gitbook\&utm_campaign=readme).
-
-[![](.gitbook/assets/gatsby-i18next.jpg)](https://www.locize.com/blog/gatsby-i18n/?utm_source=react_i18next_com\&utm_medium=gitbook\&utm_campaign=readme)
+[Here](https://github.com/locize/locize-gatsby-example) you can find an example.
 {% endhint %}
 
 ## What does my code look like
